@@ -1,0 +1,11 @@
+streamlit
+google-play-scraper
+praw
+openai
+python-dotenv
+plotly
+numpy
+pandas
+scikit-learn
+tqdm
+langdetect
